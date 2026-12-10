@@ -1,0 +1,1267 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews by Alia (@reveiws_by_alia) | Honest Beauty, Style & Lifestyle</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cormorant Garamond for Editorial Serif & Plus Jakarta Sans / Inter for Clean UI -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Cormorant Garamond', 'serif'],
+                    },
+                    colors: {
+                        cream: '#FAF7F2',
+                        sand: '#F2ECE4',
+                        blush: '#EBD7D0',
+                        terracotta: '#C87D65',
+                        terracottaDark: '#A8624C',
+                        sage: '#7A8B76',
+                        sageLight: '#E3E9E1',
+                        charcoal: '#2A2624',
+                        muted: '#6E6662'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom subtle animations and scrollbar */
+        body {
+            background-color: #FAF7F2;
+            color: #2A2624;
+            overflow-x: hidden;
+        }
+
+        .glass-nav {
+            background: rgba(250, 247, 242, 0.85);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.72);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+        }
+
+        /* Product Card Aesthetic Gradients */
+        .grad-skincare { background: linear-gradient(135deg, #F5E6E0 0%, #E8C7BC 100%); }
+        .grad-fashion { background: linear-gradient(135deg, #EFEAE2 0%, #DCD0C0 100%); }
+        .grad-tech { background: linear-gradient(135deg, #E2EAE3 0%, #C6D6C8 100%); }
+        .grad-viral { background: linear-gradient(135deg, #F6E2D8 0%, #E5B9A8 100%); }
+
+        /* Modal transitions */
+        .modal-backdrop {
+            transition: opacity 0.25s ease;
+        }
+        .modal-panel {
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease;
+        }
+
+        /* Hide scrollbar for horizontal pills on mobile */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-blush selection:text-charcoal">
+
+    <!-- ==================== 1. STICKY NAVIGATION BAR ==================== -->
+    <header class="sticky top-0 z-40 glass-nav border-b border-stone-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo & Handle -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-terracotta to-blush flex items-center justify-center text-white font-serif italic text-2xl font-bold shadow-sm group-hover:scale-105 transition-transform">
+                        A
+                    </div>
+                    <div>
+                        <span class="block font-serif text-2xl font-bold tracking-tight text-charcoal leading-none">Reviews by Alia</span>
+                        <span class="text-xs font-medium text-terracotta tracking-wide">@reveiws_by_alia</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav Links -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-muted">
+                    <a href="#reviews" class="hover:text-charcoal transition-colors">Reviews</a>
+                    <a href="#categories" class="hover:text-charcoal transition-colors">Categories</a>
+                    <a href="#about" class="hover:text-charcoal transition-colors">About</a>
+                    <a href="#mediakit" class="hover:text-charcoal transition-colors">Media Kit</a>
+                    <a href="#collaborate" class="hover:text-charcoal transition-colors">Collaborate</a>
+                </nav>
+
+                <!-- Primary Instagram CTA & Mobile Menu Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="https://www.instagram.com/reveiws_by_alia?dmpr=Z3F6M3Rud3U5amR2" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="inline-flex items-center gap-2 px-4 py-2.5 sm:px-5 sm:py-2.5 rounded-full bg-charcoal text-cream text-xs sm:text-sm font-medium hover:bg-terracotta transition-all duration-300 shadow-sm hover:shadow">
+                        <!-- Instagram SVG Icon -->
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                        <span>Follow on Instagram</span>
+                    </a>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl bg-sand text-charcoal hover:bg-blush transition-colors">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path id="menu-icon-open" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                            <path id="menu-icon-close" class="hidden" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-cream border-b border-stone-200 px-6 py-5 space-y-3">
+            <a href="#reviews" class="mobile-nav-link block py-2 text-base font-medium text-charcoal hover:text-terracotta">Reviews & Top Picks</a>
+            <a href="#categories" class="mobile-nav-link block py-2 text-base font-medium text-charcoal hover:text-terracotta">Categories</a>
+            <a href="#about" class="mobile-nav-link block py-2 text-base font-medium text-charcoal hover:text-terracotta">About Alia</a>
+            <a href="#mediakit" class="mobile-nav-link block py-2 text-base font-medium text-charcoal hover:text-terracotta">Media Kit & Stats</a>
+            <a href="#collaborate" class="mobile-nav-link block py-2 text-base font-medium text-charcoal hover:text-terracotta">Brand Collaborate</a>
+        </div>
+    </header>
+
+    <!-- ==================== 2. EDITORIAL HERO SECTION ==================== -->
+    <section class="relative overflow-hidden pt-10 pb-16 sm:pt-16 sm:pb-24">
+        <!-- Decorative Ambient Blur Shapes -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-blush/50 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute top-40 -left-24 w-80 h-80 bg-sageLight/70 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Editorial Copy -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/80 border border-blush shadow-xs text-xs font-semibold uppercase tracking-widest text-terracotta">
+                        <span class="w-2 h-2 rounded-full bg-sage animate-pulse"></span>
+                        Unfiltered • Aesthetic • Tested
+                    </div>
+
+                    <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-semibold text-charcoal leading-[1.08] tracking-tight">
+                        Honest reviews for your <span class="italic font-normal text-terracotta">everyday</span> ritual.
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-muted max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Welcome to <strong class="text-charcoal font-semibold">@reveiws_by_alia</strong>—your curated edit of real wear-tests, skincare deep dives, wardrobe staples, and viral finds tested so you only buy what’s truly worth the hype.
+                    </p>
+
+                    <!-- Primary Action Buttons -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#reviews" class="px-7 py-3.5 rounded-full bg-terracotta text-white font-medium text-sm hover:bg-terracottaDark transition-all shadow-md hover:shadow-lg">
+                            Explore Latest Reviews
+                        </a>
+                        <a href="https://www.instagram.com/reveiws_by_alia?dmpr=Z3F6M3Rud3U5amR2" 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           class="px-7 py-3.5 rounded-full bg-white text-charcoal border border-stone-200 font-medium text-sm hover:border-terracotta hover:text-terracotta transition-all">
+                            Watch Reels on IG ↗
+                        </a>
+                    </div>
+
+                    <!-- Interactive Quick-Filter Pills -->
+                    <div class="pt-4">
+                        <p class="text-xs font-semibold uppercase tracking-wider text-muted mb-3">Quick Jump by Verdict & Mood:</p>
+                        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2">
+                            <button onclick="quickFilterTrigger('verdict', 'Holy Grail')" class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-sageLight text-sage hover:bg-sage hover:text-white transition-colors cursor-pointer">
+                                ✨ Holy Grails Only
+                            </button>
+                            <button onclick="quickFilterTrigger('verdict', 'Worth the Hype')" class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-blush/60 text-terracottaDark hover:bg-terracotta hover:text-white transition-colors cursor-pointer">
+                                🔥 Worth the Hype
+                            </button>
+                            <button onclick="quickFilterTrigger('verdict', 'Skip It')" class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-stone-200/80 text-charcoal hover:bg-charcoal hover:text-white transition-colors cursor-pointer">
+                                🚫 Honest "Skip Its"
+                            </button>
+                            <button onclick="quickFilterTrigger('category', 'Skincare & Beauty')" class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-white border border-stone-200 text-muted hover:border-charcoal hover:text-charcoal transition-colors cursor-pointer">
+                                🧴 Skincare Edits
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Glassmorphic Creator Card Showcase -->
+                <div class="lg:col-span-5">
+                    <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-xl relative">
+                        <!-- Top Creator Header -->
+                        <div class="flex items-center justify-between border-b border-stone-200/80 pb-5 mb-6">
+                            <div class="flex items-center gap-4">
+                                <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-terracotta via-blush to-sand p-0.5 shadow-sm">
+                                    <div class="w-full h-full rounded-[14px] bg-cream flex items-center justify-center">
+                                        <span class="font-serif italic text-3xl font-bold text-terracotta">Alia</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex items-center gap-1.5">
+                                        <h2 class="font-serif text-2xl font-bold text-charcoal">Alia</h2>
+                                        <!-- Verified Aesthetic Badge -->
+                                        <svg class="w-5 h-5 text-terracotta" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M12 2L14.8 4.4L18.5 4.1L19.6 7.6L22.6 9.8L21.5 13.3L22.6 16.8L19.6 19L18.5 22.5L14.8 22.2L12 24.6L9.2 22.2L5.5 22.5L4.4 19L1.4 16.8L2.5 13.3L1.4 9.8L4.4 7.6L5.5 4.1L9.2 4.4L12 2ZM10.5 16.2L17.2 9.5L15.8 8.1L10.5 13.4L8.2 11.1L6.8 12.5L10.5 16.2Z"/>
+                                        </svg>
+                                    </div>
+                                    <a href="https://www.instagram.com/reveiws_by_alia?dmpr=Z3F6M3Rud3U5amR2" target="_blank" rel="noopener noreferrer" class="text-sm text-muted hover:text-terracotta transition-colors">@reveiws_by_alia</a>
+                                </div>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-sageLight text-sage text-xs font-semibold">100% Unsponsored Honesty</span>
+                        </div>
+
+                        <!-- Featured Editorial Note -->
+                        <div class="space-y-4">
+                            <p class="font-serif italic text-xl text-charcoal leading-snug">
+                                “I test products for at least 14 days in natural lighting before they ever make it to my feed. No filters, no fluff.”
+                            </p>
+
+                            <!-- Mini Spotlight Grid -->
+                            <div class="grid grid-cols-3 gap-3 pt-2">
+                                <div class="bg-cream/90 rounded-2xl p-3.5 text-center border border-stone-200/60">
+                                    <span class="block font-serif text-2xl font-bold text-charcoal">140+</span>
+                                    <span class="text-[11px] text-muted font-medium">Products Tested</span>
+                                </div>
+                                <div class="bg-cream/90 rounded-2xl p-3.5 text-center border border-stone-200/60">
+                                    <span class="block font-serif text-2xl font-bold text-terracotta">8.4%</span>
+                                    <span class="text-[11px] text-muted font-medium">Avg Engagement</span>
+                                </div>
+                                <div class="bg-cream/90 rounded-2xl p-3.5 text-center border border-stone-200/60">
+                                    <span class="block font-serif text-2xl font-bold text-sage">4.8★</span>
+                                    <span class="text-[11px] text-muted font-medium">Community Trust</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Direct Profile Link Footer inside Hero Card -->
+                        <div class="mt-6 pt-5 border-t border-stone-200/80 flex items-center justify-between">
+                            <span class="text-xs text-muted">New Reels every Tue, Thu & Sun</span>
+                            <a href="https://www.instagram.com/reveiws_by_alia?dmpr=Z3F6M3Rud3U5amR2" 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               class="text-xs font-semibold text-terracotta hover:text-terracottaDark flex items-center gap-1">
+                                Open Instagram Profile <span>→</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. LATEST REVIEWS & TOP PICKS GRID ==================== -->
+    <section id="reviews" class="py-16 sm:py-24 bg-white/60 border-y border-stone-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                <div>
+                    <span class="text-xs font-semibold uppercase tracking-widest text-terracotta">Curated & Tested</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-charcoal mt-1">Latest Reviews & Top Picks</h2>
+                </div>
+
+                <!-- Search Input & Verdict Filter -->
+                <div class="flex flex-col sm:flex-row gap-3 w-full md:w-auto">
+                    <div class="relative flex-1 sm:w-64">
+                        <input type="text" 
+                               id="review-search" 
+                               placeholder="Search serums, bags, gadgets..." 
+                               class="w-full pl-10 pr-4 py-2.5 rounded-full bg-cream border border-stone-200 text-sm text-charcoal placeholder-muted focus:outline-none focus:border-terracotta transition-colors">
+                        <svg class="w-4 h-4 text-muted absolute left-3.5 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                        </svg>
+                    </div>
+
+                    <select id="verdict-filter" aria-label="Filter by Verdict" class="px-4 py-2.5 rounded-full bg-cream border border-stone-200 text-sm text-charcoal focus:outline-none focus:border-terracotta cursor-pointer">
+                        <option value="All">All Verdicts</option>
+                        <option value="Holy Grail">✨ Holy Grail</option>
+                        <option value="Worth the Hype">🔥 Worth the Hype</option>
+                        <option value="Skip It">🚫 Skip It</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div id="categories" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-4 mb-8">
+                <button data-category="All" class="category-tab active px-5 py-2.5 rounded-full text-sm font-medium whitespace-nowrap transition-all bg-charcoal text-cream shadow-xs">
+                    All Reviews
+                </button>
+                <button data-category="Skincare & Beauty" class="category-tab px-5 py-2.5 rounded-full text-sm font-medium whitespace-nowrap transition-all bg-cream text-muted hover:text-charcoal border border-stone-200/80">
+                    Skincare & Beauty
+                </button>
+                <button data-category="Fashion & Style" class="category-tab px-5 py-2.5 rounded-full text-sm font-medium whitespace-nowrap transition-all bg-cream text-muted hover:text-charcoal border border-stone-200/80">
+                    Fashion & Style
+                </button>
+                <button data-category="Tech & Lifestyle" class="category-tab px-5 py-2.5 rounded-full text-sm font-medium whitespace-nowrap transition-all bg-cream text-muted hover:text-charcoal border border-stone-200/80">
+                    Tech & Lifestyle
+                </button>
+                <button data-category="Viral Finds" class="category-tab px-5 py-2.5 rounded-full text-sm font-medium whitespace-nowrap transition-all bg-cream text-muted hover:text-charcoal border border-stone-200/80">
+                    Viral Finds
+                </button>
+            </div>
+
+            <!-- Active Filter Status & Reset -->
+            <div id="filter-status-bar" class="hidden items-center justify-between bg-sand/70 rounded-2xl px-4 py-2.5 mb-6 text-xs text-charcoal">
+                <span id="filter-status-text">Showing filtered results</span>
+                <button onclick="resetAllFilters()" class="font-semibold text-terracotta hover:underline">Reset Filters</button>
+            </div>
+
+            <!-- Reviews Grid Container (Populated via JS) -->
+            <div id="reviews-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- Review Cards Injected Dynamically -->
+            </div>
+
+            <!-- Empty State when no search/filter matches -->
+            <div id="empty-reviews-state" class="hidden text-center py-16 bg-cream rounded-3xl border border-stone-200/70">
+                <div class="w-14 h-14 rounded-2xl bg-blush/50 text-terracotta flex items-center justify-center mx-auto mb-4 text-2xl">
+                    🔍
+                </div>
+                <h3 class="font-serif text-2xl font-semibold text-charcoal">No matching reviews found</h3>
+                <p class="text-sm text-muted mt-1 max-w-md mx-auto">Try clearing your search or switching categories—or suggest this product for Alia to test next!</p>
+                <button onclick="resetAllFilters()" class="mt-5 px-6 py-2.5 rounded-full bg-charcoal text-cream text-sm font-medium hover:bg-terracotta transition-colors">
+                    Show All Reviews
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT ALIA EDITORIAL STRIP ==================== -->
+    <section id="about" class="py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-sand/80 rounded-3xl p-8 sm:p-12 lg:p-16 border border-stone-200/80 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-5">
+                    <div class="aspect-[4/5] rounded-3xl bg-gradient-to-br from-blush via-cream to-sageLight p-8 flex flex-col justify-between border border-white shadow-inner relative overflow-hidden">
+                        <div class="flex justify-between items-start">
+                            <span class="px-3 py-1 rounded-full bg-white/80 text-xs font-semibold text-charcoal">The Philosophy</span>
+                            <span class="font-serif italic text-3xl text-terracotta">01.</span>
+                        </div>
+                        <div class="my-auto text-center space-y-3">
+                            <div class="w-20 h-20 rounded-full bg-white/90 mx-auto flex items-center justify-center shadow-sm text-3xl">
+                                ✨
+                            </div>
+                            <p class="font-serif text-3xl font-semibold text-charcoal leading-tight">
+                                “Real skin texture. Honest wear-tests. Zero buyer’s remorse.”
+                            </p>
+                        </div>
+                        <div class="text-xs text-muted flex justify-between items-center border-t border-charcoal/10 pt-4">
+                            <span>@reveiws_by_alia</span>
+                            <span>Curated Edit</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="text-xs font-semibold uppercase tracking-widest text-terracotta">Behind the Feed</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-charcoal leading-tight">
+                        Why I started <span class="italic font-normal">Reviews by Alia</span>
+                    </h2>
+                    <p class="text-muted leading-relaxed text-base">
+                        Between paid hype cycles and heavily filtered swatches, finding products that genuinely deliver has become exhausting. I created <strong class="text-charcoal">@reveiws_by_alia</strong> as a trusted corner of Instagram where aesthetic storytelling meets rigorous everyday testing.
+                    </p>
+                    <p class="text-muted leading-relaxed text-base">
+                        Whether it’s a viral barrier serum tested over three weeks, an everyday shoulder bag evaluated for stitch quality, or a minimalist desk upgrade, every review breaks down pros, cons, price-to-value ratio, and who it’s actually for.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+                        <div class="bg-cream rounded-2xl p-4 border border-stone-200/70">
+                            <span class="text-lg">🔬</span>
+                            <h3 class="font-semibold text-sm text-charcoal mt-1">14-Day Wear Tests</h3>
+                            <p class="text-xs text-muted mt-1">No first-impression-only verdicts on skincare or staples.</p>
+                        </div>
+                        <div class="bg-cream rounded-2xl p-4 border border-stone-200/70">
+                            <span class="text-lg">☀️</span>
+                            <h3 class="font-semibold text-sm text-charcoal mt-1">Natural Lighting</h3>
+                            <p class="text-xs text-muted mt-1">True-to-life swatches and textures without beauty filters.</p>
+                        </div>
+                        <div class="bg-cream rounded-2xl p-4 border border-stone-200/70">
+                            <span class="text-lg">💬</span>
+                            <h3 class="font-semibold text-sm text-charcoal mt-1">Community First</h3>
+                            <p class="text-xs text-muted mt-1">Over 60% of tested items are requested by followers.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. CREATOR MEDIA KIT & AUDIENCE INSIGHTS ==================== -->
+    <section id="mediakit" class="py-16 sm:py-24 bg-charcoal text-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Header -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                <div>
+                    <span class="text-xs font-semibold uppercase tracking-widest text-blush">Brand Partnerships & PR</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-white mt-1">Creator Media Kit & Insights</h2>
+                </div>
+                <a href="https://www.instagram.com/reveiws_by_alia?dmpr=Z3F6M3Rud3U5amR2" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/10 hover:bg-terracotta text-white text-sm font-medium transition-colors self-start md:self-auto">
+                    View Live IG Insights ↗
+                </a>
+            </div>
+
+            <!-- Key Audience Metrics Cards -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mb-12">
+                <div class="rounded-3xl bg-white/5 border border-white/10 p-6">
+                    <span class="text-xs uppercase tracking-wider text-stone-400">Avg. Engagement Rate</span>
+                    <div class="font-serif text-4xl sm:text-5xl font-bold text-blush mt-2">8.4%</div>
+                    <p class="text-xs text-sageLight mt-2">↑ 3.2x industry benchmark</p>
+                </div>
+                <div class="rounded-3xl bg-white/5 border border-white/10 p-6">
+                    <span class="text-xs uppercase tracking-wider text-stone-400">Monthly Accounts Reached</span>
+                    <div class="font-serif text-4xl sm:text-5xl font-bold text-white mt-2">185K+</div>
+                    <p class="text-xs text-stone-400 mt-2">High-intent beauty & lifestyle shoppers</p>
+                </div>
+                <div class="rounded-3xl bg-white/5 border border-white/10 p-6">
+                    <span class="text-xs uppercase tracking-wider text-stone-400">Save-to-View Ratio</span>
+                    <div class="font-serif text-4xl sm:text-5xl font-bold text-terracotta mt-2">6.1%</div>
+                    <p class="text-xs text-stone-400 mt-2">Followers bookmark reviews to shop</p>
+                </div>
+                <div class="rounded-3xl bg-white/5 border border-white/10 p-6">
+                    <span class="text-xs uppercase tracking-wider text-stone-400">Core Audience</span>
+                    <div class="font-serif text-4xl sm:text-5xl font-bold text-sageLight mt-2">82%</div>
+                    <p class="text-xs text-stone-400 mt-2">Women aged 20–34</p>
+                </div>
+            </div>
+
+            <!-- Audience Demographics & Interactive Deliverable Builder -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                
+                <!-- Left: Audience Demographics & Content Pillars -->
+                <div class="lg:col-span-5 rounded-3xl bg-white/5 border border-white/10 p-6 sm:p-8 flex flex-col justify-between space-y-6">
+                    <div>
+                        <h3 class="font-serif text-2xl font-semibold text-white mb-4">Audience Breakdown</h3>
+                        
+                        <!-- Age Bars -->
+                        <div class="space-y-4">
+                            <div>
+                                <div class="flex justify-between text-xs mb-1.5">
+                                    <span class="text-stone-300">Ages 18–24 (Gen-Z Aesthetic)</span>
+                                    <span class="font-semibold text-blush">38%</span>
+                                </div>
+                                <div class="w-full h-2 rounded-full bg-white/10 overflow-hidden">
+                                    <div class="h-full bg-blush rounded-full" style="width: 38%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-xs mb-1.5">
+                                    <span class="text-stone-300">Ages 25–34 (Young Professionals)</span>
+                                    <span class="font-semibold text-terracotta">44%</span>
+                                </div>
+                                <div class="w-full h-2 rounded-full bg-white/10 overflow-hidden">
+                                    <div class="h-full bg-terracotta rounded-full" style="width: 44%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-xs mb-1.5">
+                                    <span class="text-stone-300">Ages 35+ (Skincare Enthusiasts)</span>
+                                    <span class="font-semibold text-sageLight">18%</span>
+                                </div>
+                                <div class="w-full h-2 rounded-full bg-white/10 overflow-hidden">
+                                    <div class="h-full bg-sageLight rounded-full" style="width: 18%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-white/10">
+                        <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-400 mb-3">Top Performing Formats</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1.5 rounded-full bg-white/10 text-xs text-stone-200">🎬 Aesthetic Reels</span>
+                            <span class="px-3 py-1.5 rounded-full bg-white/10 text-xs text-stone-200">📦 ASMR Unboxings</span>
+                            <span class="px-3 py-1.5 rounded-full bg-white/10 text-xs text-stone-200">⏱️ 14-Day Wear Tests</span>
+                            <span class="px-3 py-1.5 rounded-full bg-white/10 text-xs text-stone-200">🆚 Dupe vs. High-End</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Interactive Deliverable & Campaign Estimator -->
+                <div class="lg:col-span-7 rounded-3xl bg-cream text-charcoal p-6 sm:p-8 shadow-xl">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-charcoal">Interactive Rate Card & Package Builder</h3>
+                        <span class="px-3 py-1 rounded-full bg-blush/60 text-terracottaDark text-xs font-semibold">2026 PR Rates</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-muted mb-6">Select deliverables below to build a custom campaign estimate and pre-fill your collaboration inquiry.</p>
+
+                    <!-- Deliverable Checkboxes -->
+                    <div id="deliverables-list" class="space-y-3 mb-6">
+                        <label class="flex items-center justify-between p-4 rounded-2xl border border-stone-200 bg-white hover:border-terracotta transition-colors cursor-pointer">
+                            <div class="flex items-center gap-3">
+                                <input type="checkbox" class="deliverable-checkbox w-5 h-5 accent-terracotta rounded cursor-pointer" data-name="Dedicated Instagram Reel (30–60s)" data-price="350" checked>
+                                <div>
+                                    <span class="block font-semibold text-sm text-charcoal">Dedicated Instagram Reel (30–60s)</span>
+                                    <span class="text-xs text-muted">Hook-driven honest review, natural lighting & cover graphic</span>
+                                </div>
+                            </div>
+                            <span class="font-serif text-xl font-bold text-charcoal">$350</span>
+                        </label>
+
+                        <label class="flex items-center justify-between p-4 rounded-2xl border border-stone-200 bg-white hover:border-terracotta transition-colors cursor-pointer">
+                            <div class="flex items-center gap-3">
+                                <input type="checkbox" class="deliverable-checkbox w-5 h-5 accent-terracotta rounded cursor-pointer" data-name="3-Frame IG Story Sequence + Link Sticker" data-price="150">
+                                <div>
+                                    <span class="block font-semibold text-sm text-charcoal">3-Frame IG Story Sequence + Link Sticker</span>
+                                    <span class="text-xs text-muted">Unboxing, texture close-up & direct conversion CTA</span>
+                                </div>
+                            </div>
+                            <span class="font-serif text-xl font-bold text-charcoal">$150</span>
+                        </label>
+
+                        <label class="flex items-center justify-between p-4 rounded-2xl border border-stone-200 bg-white hover:border-terracotta transition-colors cursor-pointer">
+                            <div class="flex items-center gap-3">
+                                <input type="checkbox" class="deliverable-checkbox w-5 h-5 accent-terracotta rounded cursor-pointer" data-name="Editorial Carousel Post (5–7 Slides)" data-price="250">
+                                <div>
+                                    <span class="block font-semibold text-sm text-charcoal">Editorial Carousel Post (5–7 Slides)</span>
+                                    <span class="text-xs text-muted">High-save breakdown with swatches, pros & routine placement</span>
+                                </div>
+                            </div>
+                            <span class="font-serif text-xl font-bold text-charcoal">$250</span>
+                        </label>
+
+                        <label class="flex items-center justify-between p-4 rounded-2xl border border-stone-200 bg-white hover:border-terracotta transition-colors cursor-pointer">
+                            <div class="flex items-center gap-3">
+                                <input type="checkbox" class="deliverable-checkbox w-5 h-5 accent-terracotta rounded cursor-pointer" data-name="UGC Raw Vertical Video Package (No Posting)" data-price="280">
+                                <div>
+                                    <span class="block font-semibold text-sm text-charcoal">UGC Vertical Video Asset (30-Day Ad Rights)</span>
+                                    <span class="text-xs text-muted">2 hooks + B-roll delivered in 4K for your brand’s paid ads</span>
+                                </div>
+                            </div>
+                            <span class="font-serif text-xl font-bold text-charcoal">$280</span>
+                        </label>
+                    </div>
+
+                    <!-- Estimated Total & Apply to Form CTA -->
+                    <div class="bg-sand rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border border-stone-200">
+                        <div>
+                            <span class="text-xs uppercase tracking-wider text-muted font-semibold">Estimated Campaign Total</span>
+                            <div class="flex items-baseline gap-2">
+                                <span id="estimated-total" class="font-serif text-3xl sm:text-4xl font-bold text-charcoal">$350</span>
+                                <span id="bundle-discount-badge" class="hidden text-xs font-semibold text-sage bg-sageLight px-2.5 py-0.5 rounded-full">10% Multi-Deliverable Bundle Applied!</span>
+                            </div>
+                        </div>
+                        <button onclick="applyPackageToInquiry()" class="px-6 py-3 rounded-full bg-charcoal text-cream text-sm font-medium hover:bg-terracotta transition-colors cursor-pointer">
+                            Request This Package ↓
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. BRAND COLLABORATION & FOLLOWER SUGGESTION FORMS ==================== -->
+    <section id="collaborate" class="py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                
+                <!-- Left: Brand Collaboration & PR Inquiry Form (7 cols) -->
+                <div class="lg:col-span-7 bg-white rounded-3xl p-7 sm:p-10 border border-stone-200/80 shadow-sm">
+                    <span class="text-xs font-semibold uppercase tracking-widest text-terracotta">Work With Alia</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal mt-1">Brand Collaboration & PR Inquiry</h2>
+                    <p class="text-sm text-muted mt-2 mb-6">
+                        Planning a product launch, gifting campaign, or sponsored review? Fill out the details below. Note: Sponsored features still adhere to Alia's honest review policy.
+                    </p>
+
+                    <form id="brand-collab-form" novalidate class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="brand-name" class="block text-xs font-semibold text-charcoal mb-1.5">Brand / Agency Name *</label>
+                                <input type="text" id="brand-name" required placeholder="e.g. Lumière Skincare" class="w-full px-4 py-3 rounded-xl bg-cream border border-stone-200 text-sm focus:outline-none focus:border-terracotta">
+                                <p class="error-msg hidden text-xs text-red-600 mt-1">Please enter your brand or agency name.</p>
+                            </div>
+                            <div>
+                                <label for="contact-email" class="block text-xs font-semibold text-charcoal mb-1.5">Work Email *</label>
+                                <input type="email" id="contact-email" required placeholder="pr@yourbrand.com" class="w-full px-4 py-3 rounded-xl bg-cream border border-stone-200 text-sm focus:outline-none focus:border-terracotta">
+                                <p class="error-msg hidden text-xs text-red-600 mt-1">Please enter a valid work email address.</p>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="collab-type" class="block text-xs font-semibold text-charcoal mb-1.5">Partnership Type</label>
+                                <select id="collab-type" class="w-full px-4 py-3 rounded-xl bg-cream border border-stone-200 text-sm focus:outline-none focus:border-terracotta">
+                                    <option value="Sponsored Reel / Post">Sponsored Reel / Post</option>
+                                    <option value="PR Gifting (No Obligation)">PR Gifting (Honest Review Consideration)</option>
+                                    <option value="UGC Video Creation">UGC Video Creation</option>
+                                    <option value="Long-Term Brand Ambassador">Long-Term Brand Ambassador</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="campaign-budget" class="block text-xs font-semibold text-charcoal mb-1.5">Estimated Budget / Package</label>
+                                <input type="text" id="campaign-budget" placeholder="e.g. $350 or PR Gifting" class="w-full px-4 py-3 rounded-xl bg-cream border border-stone-200 text-sm focus:outline-none focus:border-terracotta">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="campaign-details" class="block text-xs font-semibold text-charcoal mb-1.5">Campaign Details & Product Info *</label>
+                            <textarea id="campaign-details" rows="4" required placeholder="Tell Alia about your product, target launch dates, and selected deliverables..." class="w-full px-4 py-3 rounded-xl bg-cream border border-stone-200 text-sm focus:outline-none focus:border-terracotta"></textarea>
+                            <p class="error-msg hidden text-xs text-red-600 mt-1">Please include a brief note about your campaign or product.</p>
+                        </div>
+
+                        <button type="submit" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-terracotta text-white font-medium text-sm hover:bg-terracottaDark transition-all shadow-sm cursor-pointer">
+                            Send Collaboration Inquiry
+                        </button>
+                    </form>
+
+                    <!-- Brand Form Confirmation Box -->
+                    <div id="brand-form-success" class="hidden mt-6 p-5 rounded-2xl bg-sageLight border border-sage/30 text-charcoal">
+                        <div class="flex items-start gap-3">
+                            <span class="text-xl">✅</span>
+                            <div>
+                                <h4 class="font-semibold text-sm text-charcoal">Inquiry Received!</h4>
+                                <p id="brand-success-details" class="text-xs text-muted mt-1">Thank you for reaching out to @reveiws_by_alia. Alia’s management team typically responds within 24–48 business hours.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Follower "Suggest a Product to Review" Box (5 cols) -->
+                <div class="lg:col-span-5 flex flex-col justify-between bg-sand/90 rounded-3xl p-7 sm:p-10 border border-stone-200/80">
+                    <div>
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white text-xs font-semibold text-sage mb-3">
+                            💌 Community Requests
+                        </span>
+                        <h3 class="font-serif text-3xl font-semibold text-charcoal">Suggest a Product to Review</h3>
+                        <p class="text-sm text-muted mt-2 mb-6">
+                            Eyeballing a viral moisturizer, an aesthetic tote, or an Amazon home gadget? Drop it below so Alia can put it to the test before you spend your money!
+                        </p>
+
+                        <form id="product-suggest-form" novalidate class="space-y-4">
+                            <div>
+                                <label for="suggest-product-name" class="block text-xs font-semibold text-charcoal mb-1.5">Product & Brand Name *</label>
+                                <input type="text" id="suggest-product-name" required placeholder="e.g. Rhode Peptide Lip Tint" class="w-full px-4 py-3 rounded-xl bg-white border border-stone-200 text-sm focus:outline-none focus:border-terracotta">
+                                <p class="error-msg hidden text-xs text-red-600 mt-1">Please enter the product name you'd like reviewed.</p>
+                            </div>
+
+                            <div>
+                                <label for="suggest-category" class="block text-xs font-semibold text-charcoal mb-1.5">Category</label>
+                                <select id="suggest-category" class="w-full px-4 py-3 rounded-xl bg-white border border-stone-200 text-sm focus:outline-none focus:border-terracotta">
+                                    <option value="Skincare & Beauty">Skincare & Beauty</option>
+                                    <option value="Fashion & Style">Fashion & Style</option>
+                                    <option value="Tech & Lifestyle">Tech & Lifestyle</option>
+                                    <option value="Viral Finds">Viral Finds</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="suggest-ig-handle" class="block text-xs font-semibold text-charcoal mb-1.5">Your Instagram Handle (Optional for shoutout)</label>
+                                <input type="text" id="suggest-ig-handle" placeholder="@yourhandle" class="w-full px-4 py-3 rounded-xl bg-white border border-stone-200 text-sm focus:outline-none focus:border-terracotta">
+                            </div>
+
+                            <button type="submit" class="w-full px-6 py-3.5 rounded-full bg-charcoal text-cream font-medium text-sm hover:bg-terracotta transition-colors cursor-pointer">
+                                Submit Product Request ✨
+                            </button>
+                        </form>
+
+                        <!-- Follower Suggestion Confirmation Box -->
+                        <div id="suggest-form-success" class="hidden mt-5 p-4 rounded-2xl bg-white border border-blush text-charcoal">
+                            <p id="suggest-success-text" class="text-xs font-medium text-charcoal"></p>
+                        </div>
+                    </div>
+
+                    <!-- Recent Community Queue Preview -->
+                    <div class="mt-8 pt-6 border-t border-charcoal/10">
+                        <span class="block text-[11px] font-semibold uppercase tracking-wider text-muted mb-2.5">Recently Added to Testing Queue:</span>
+                        <div id="testing-queue-pills" class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 rounded-full bg-white/80 text-xs text-charcoal border border-stone-200/70">Matcha Whisk Set</span>
+                            <span class="px-3 py-1 rounded-full bg-white/80 text-xs text-charcoal border border-stone-200/70">Cloud Slide Sandals</span>
+                            <span class="px-3 py-1 rounded-full bg-white/80 text-xs text-charcoal border border-stone-200/70">Niacinamide 10% Drops</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. CLEAN EDITORIAL FOOTER ==================== -->
+    <footer class="bg-cream border-t border-stone-200/80 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="text-center md:text-left">
+                    <span class="font-serif text-2xl font-bold text-charcoal">Reviews by Alia</span>
+                    <p class="text-xs text-muted mt-1">Honest beauty, style & everyday lifestyle edits • <a href="https://www.instagram.com/reveiws_by_alia?dmpr=Z3F6M3Rud3U5amR2" target="_blank" rel="noopener noreferrer" class="text-terracotta font-medium hover:underline">@reveiws_by_alia</a></p>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-6 text-xs font-medium text-muted">
+                    <a href="#reviews" class="hover:text-charcoal">Reviews</a>
+                    <a href="#about" class="hover:text-charcoal">About</a>
+                    <a href="#mediakit" class="hover:text-charcoal">Media Kit</a>
+                    <a href="#collaborate" class="hover:text-charcoal">Collaborate</a>
+                    <a href="https://www.instagram.com/reveiws_by_alia?dmpr=Z3F6M3Rud3U5amR2" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-charcoal text-cream hover:bg-terracotta transition-colors">
+                        Instagram (@reveiws_by_alia) ↗
+                    </a>
+                </div>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-stone-200/60 flex flex-col sm:flex-row items-center justify-between text-[11px] text-muted gap-2">
+                <p>© 2026 Reviews by Alia (@reveiws_by_alia). All opinions & wear-tests are 100% genuine.</p>
+                <p>Designed for aesthetic clarity & transparent product discovery.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== DETAILED REVIEW MODAL POPUP ==================== -->
+    <div id="review-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6">
+        <!-- Backdrop -->
+        <div id="modal-backdrop" onclick="closeReviewModal()" class="modal-backdrop fixed inset-0 bg-charcoal/60 backdrop-blur-xs"></div>
+
+        <!-- Modal Dialog Panel -->
+        <div class="modal-panel relative w-full max-w-2xl bg-cream rounded-3xl shadow-2xl border border-stone-200 overflow-hidden z-10 max-h-[90vh] flex flex-col">
+            
+            <!-- Top Visual Banner inside Modal -->
+            <div id="modal-banner" class="p-6 sm:p-8 grad-skincare flex items-start justify-between">
+                <div class="flex items-center gap-4">
+                    <div id="modal-icon" class="w-16 h-16 rounded-2xl bg-white/90 shadow-sm flex items-center justify-center text-3xl">
+                        🧴
+                    </div>
+                    <div>
+                        <span id="modal-category" class="text-xs font-semibold uppercase tracking-wider text-charcoal/70">Skincare & Beauty</span>
+                        <h3 id="modal-title" class="font-serif text-2xl sm:text-3xl font-bold text-charcoal leading-tight mt-0.5">Product Title</h3>
+                        <p id="modal-brand" class="text-xs font-medium text-charcoal/80 mt-0.5">Brand Name • $38</p>
+                    </div>
+                </div>
+
+                <button onclick="closeReviewModal()" aria-label="Close Review Modal" class="w-9 h-9 rounded-full bg-white/80 hover:bg-white text-charcoal flex items-center justify-center shadow-xs transition-colors cursor-pointer">
+                    ✕
+                </button>
+            </div>
+
+            <!-- Scrollable Review Body -->
+            <div class="p-6 sm:p-8 overflow-y-auto space-y-6">
+                <!-- Verdict & Rating Strip -->
+                <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-stone-200">
+                    <div class="flex items-center gap-2.5">
+                        <span id="modal-verdict-badge" class="px-3.5 py-1 rounded-full text-xs font-bold bg-sageLight text-sage">Holy Grail</span>
+                        <span id="modal-rating" class="text-sm font-bold text-charcoal">★★★★★ 4.9/5</span>
+                    </div>
+                    <span id="modal-test-duration" class="text-xs text-muted font-medium">Tested for 21 Days</span>
+                </div>
+
+                <!-- Alia's Full Honest Take -->
+                <div>
+                    <h4 class="text-xs font-semibold uppercase tracking-wider text-terracotta mb-2">Alia's Full Honest Verdict</h4>
+                    <p id="modal-full-review" class="text-sm sm:text-base text-charcoal leading-relaxed">
+                        Full review text goes here.
+                    </p>
+                </div>
+
+                <!-- Pros & Cons Two-Column Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-white rounded-2xl p-4 border border-stone-200/70">
+                        <h5 class="text-xs font-bold uppercase tracking-wider text-sage mb-2">What I Loved</h5>
+                        <ul id="modal-pros" class="space-y-1.5 text-xs sm:text-sm text-charcoal">
+                            <!-- Pros injected -->
+                        </ul>
+                    </div>
+                    <div class="bg-white rounded-2xl p-4 border border-stone-200/70">
+                        <h5 class="text-xs font-bold uppercase tracking-wider text-terracotta mb-2">Keep in Mind</h5>
+                        <ul id="modal-cons" class="space-y-1.5 text-xs sm:text-sm text-charcoal">
+                            <!-- Cons injected -->
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Bottom Modal CTA -->
+                <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-3">
+                    <span class="text-xs text-muted">Want to see the texture & wear-test video?</span>
+                    <a href="https://www.instagram.com/reveiws_by_alia?dmpr=Z3F6M3Rud3U5amR2" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="w-full sm:w-auto text-center px-6 py-2.5 rounded-full bg-charcoal text-cream text-xs font-semibold hover:bg-terracotta transition-colors">
+                        Watch Reel on @reveiws_by_alia ↗
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== INTERACTIVE JAVASCRIPT LOGIC ==================== -->
+    <script>
+        // 1. Curated Product Reviews Dataset (No external broken images; styled with sleek gradients & icons)
+        const reviewsData = [
+            {
+                id: 1,
+                title: "Barrier Cloud Ceramide Serum",
+                brand: "Solis Botanicals",
+                price: "$34",
+                category: "Skincare & Beauty",
+                gradientClass: "grad-skincare",
+                icon: "🧴",
+                rating: 4.9,
+                verdict: "Holy Grail",
+                testDuration: "Tested for 28 Days",
+                summary: "Saved my compromised skin barrier in under a week without clogging pores or pilling under sunscreen.",
+                fullReview: "I put this milky ceramide serum through a full 4-week test during dry weather and after exfoliating nights. Unlike heavy occlusive creams that sit on top of combination skin, this absorbs in 15 seconds with a dewy, calm finish. Zero fragrance and layers seamlessly under mineral SPF and skin tints.",
+                pros: ["Calms redness overnight", "Zero pilling under makeup", "Fragrance-free & non-comedogenic"],
+                cons: ["Dropper dispenses a small amount per squeeze"]
+            },
+            {
+                id: 2,
+                title: "Sculpted Crescent Shoulder Bag",
+                brand: "Atelier Nord",
+                price: "$88",
+                category: "Fashion & Style",
+                gradientClass: "grad-fashion",
+                icon: "👜",
+                rating: 4.7,
+                verdict: "Worth the Hype",
+                testDuration: "Tested for 3 Weeks",
+                summary: "Elevated pebble vegan leather that fits a Kindle, sunglasses case, lip combo, and keys effortlessly.",
+                fullReview: "Everyone on my feed was asking if this structured crescent bag actually holds daily essentials or just looks pretty in flat-lays. Happy to report the gusseted base expands comfortably without losing its sleek crescent silhouette. Hardware feels weighty and hasn't tarnished after daily wear.",
+                pros: ["Fits a full-size Kindle + essentials", "Scratch-resistant matte finish", "Adjustable strap for coat season"],
+                cons: ["Interior zip pocket is slightly narrow"]
+            },
+            {
+                id: 3,
+                title: "Velvet Blur Lip Peptide",
+                brand: "Kora Beauty",
+                price: "$22",
+                category: "Viral Finds",
+                gradientClass: "grad-viral",
+                icon: "💄",
+                rating: 2.8,
+                verdict: "Skip It",
+                testDuration: "Tested for 10 Days",
+                summary: "Gorgeous shade range on camera, but the applicator leaks in your bag and hydration fades in 30 minutes.",
+                fullReview: "I really wanted to love this viral lip peptide because the shade 'Spiced Chai' is stunning in natural daylight. However, after carrying it in my purse for three days, product started seeping around the cap threads. Worse, once the initial gloss wears off, my lips actually felt drier than before.",
+                pros: ["Flattering neutral-warm shades", "Not sticky upon application"],
+                cons: ["Tube packaging leaks easily", "Requires constant reapplication", "Overpriced for the formula"]
+            },
+            {
+                id: 4,
+                title: "Halo MagSafe Desk Stand & Light",
+                brand: "Lumina Studio",
+                price: "$54",
+                category: "Tech & Lifestyle",
+                gradientClass: "grad-tech",
+                icon: "💡",
+                rating: 4.8,
+                verdict: "Holy Grail",
+                testDuration: "Tested for 6 Weeks",
+                summary: "My secret for crisp, natural-looking Reels even when filming on overcast rainy afternoons.",
+                fullReview: "If you film content or take frequent video calls, this weighted aluminum stand with a detachable warm-to-cool ring light is unmatched. The magnetic hold is rock solid, and the 3200K warm diffuser mimics golden-hour window light without harsh glare in your eyes.",
+                pros: ["Weighted base never tips over", "True daylight CRI 95+ color accuracy", "USB-C rechargeable battery lasts 4 hours"],
+                cons: ["Slightly heavy for travel carry-ons"]
+            },
+            {
+                id: 5,
+                title: "Linen-Blend Relaxed Trouser",
+                brand: "Maison Loom",
+                price: "$68",
+                category: "Fashion & Style",
+                gradientClass: "grad-fashion",
+                icon: "👖",
+                rating: 4.6,
+                verdict: "Worth the Hype",
+                testDuration: "Tested for 14 Days",
+                summary: "Breathable drape with an elasticated back waistband that looks tailored from front view.",
+                fullReview: "Finding wide-leg trousers that don't gape at the waist or turn into a wrinkled mess by noon is tough. The 55% linen / 45% viscose blend gives these enough weight to drape beautifully while resisting deep creases. Passed the sit-and-walk test with flying colors.",
+                pros: ["Hidden elastic back for all-day comfort", "Deep functional pockets", "Machine washable on cold"],
+                cons: ["Light oatmeal shade requires nude seamless underwear"]
+            },
+            {
+                id: 6,
+                title: "Silk-Mist Micro-Atomizer",
+                brand: "Aura Home",
+                price: "$42",
+                category: "Viral Finds",
+                gradientClass: "grad-viral",
+                icon: "🌿",
+                rating: 4.9,
+                verdict: "Worth the Hype",
+                testDuration: "Tested for 3 Weeks",
+                summary: "Whisper-quiet waterless essential oil diffuser that makes my studio apartment smell like a boutique spa.",
+                fullReview: "Traditional ultrasonic diffusers always left damp condensation on my wooden bookshelf. This cold-air nebulizing diffuser uses pure essential oil bottles directly with zero water, dispersing a super-fine dry mist that scents a 400 sq ft room in 5 minutes.",
+                pros: ["No water refills or mold cleanup", "Sleek brushed ceramic exterior", "Auto shut-off timer modes"],
+                cons: ["Works best with pure thin essential oils"]
+            }
+        ];
+
+        // State Variables
+        let activeCategory = "All";
+        let activeVerdict = "All";
+        let searchQuery = "";
+
+        // DOM References
+        const reviewsGrid = document.getElementById("reviews-grid");
+        const emptyState = document.getElementById("empty-reviews-state");
+        const categoryTabs = document.querySelectorAll(".category-tab");
+        const verdictFilter = document.getElementById("verdict-filter");
+        const searchInput = document.getElementById("review-search");
+        const filterStatusBar = document.getElementById("filter-status-bar");
+        const filterStatusText = document.getElementById("filter-status-text");
+
+        // Helper: Badge Styles by Verdict
+        function getVerdictBadgeStyle(verdict) {
+            if (verdict === "Holy Grail") {
+                return "bg-sageLight text-sage border border-sage/20";
+            } else if (verdict === "Worth the Hype") {
+                return "bg-blush/70 text-terracottaDark border border-terracotta/20";
+            } else {
+                return "bg-stone-200 text-charcoal border border-stone-300";
+            }
+        }
+
+        // Helper: Render Star String
+        function renderStars(rating) {
+            const fullStars = Math.round(rating);
+            return "★".repeat(fullStars) + "☆".repeat(5 - fullStars);
+        }
+
+        // Render Reviews Grid
+        function renderReviews() {
+            const filtered = reviewsData.filter(item => {
+                const matchesCat = activeCategory === "All" || item.category === activeCategory;
+                const matchesVerdict = activeVerdict === "All" || item.verdict === activeVerdict;
+                const matchesSearch = item.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                                      item.brand.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                                      item.summary.toLowerCase().includes(searchQuery.toLowerCase());
+                return matchesCat && matchesVerdict && matchesSearch;
+            });
+
+            // Toggle Filter Status Bar
+            if (activeCategory !== "All" || activeVerdict !== "All" || searchQuery.trim() !== "") {
+                filterStatusBar.classList.remove("hidden");
+                filterStatusBar.classList.add("flex");
+                filterStatusText.textContent = `Showing ${filtered.length} review${filtered.length === 1 ? '' : 's'} (${activeCategory} • ${activeVerdict})`;
+            } else {
+                filterStatusBar.classList.add("hidden");
+                filterStatusBar.classList.remove("flex");
+            }
+
+            if (filtered.length === 0) {
+                reviewsGrid.innerHTML = "";
+                emptyState.classList.remove("hidden");
+                return;
+            }
+
+            emptyState.classList.add("hidden");
+            reviewsGrid.innerHTML = filtered.map(item => `
+                <article class="group bg-cream rounded-3xl border border-stone-200/80 overflow-hidden shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <!-- Sleek Gradient Visual Card Header (No broken external images) -->
+                        <div class="h-44 ${item.gradientClass} p-5 flex flex-col justify-between relative overflow-hidden">
+                            <div class="flex items-center justify-between z-10">
+                                <span class="px-3 py-1 rounded-full bg-white/85 backdrop-blur-xs text-[11px] font-semibold text-charcoal">
+                                    ${item.category}
+                                </span>
+                                <span class="px-3 py-1 rounded-full text-[11px] font-bold ${getVerdictBadgeStyle(item.verdict)}">
+                                    ${item.verdict === 'Holy Grail' ? '✨ ' : item.verdict === 'Worth the Hype' ? '🔥 ' : '🚫 '}${item.verdict}
+                                </span>
+                            </div>
+
+                            <div class="flex items-end justify-between z-10">
+                                <div class="w-14 h-14 rounded-2xl bg-white/90 shadow-sm flex items-center justify-center text-3xl group-hover:scale-110 transition-transform duration-300">
+                                    ${item.icon}
+                                </div>
+                                <span class="font-serif text-xl font-bold text-charcoal bg-white/80 px-3 py-0.5 rounded-full">
+                                    ${item.price}
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Card Content -->
+                        <div class="p-6">
+                            <div class="flex items-center justify-between text-xs text-muted mb-1">
+                                <span class="font-medium">${item.brand}</span>
+                                <span class="text-terracotta font-semibold" title="${item.rating} out of 5">${renderStars(item.rating)} (${item.rating})</span>
+                            </div>
+                            <h3 class="font-serif text-2xl font-bold text-charcoal group-hover:text-terracotta transition-colors">
+                                ${item.title}
+                            </h3>
+                            <p class="text-sm text-muted mt-2.5 leading-relaxed line-clamp-3">
+                                ${item.summary}
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card Action Footer -->
+                    <div class="px-6 pb-6 pt-2 flex items-center justify-between border-t border-stone-200/50">
+                        <span class="text-[11px] text-muted">${item.testDuration}</span>
+                        <button onclick="openReviewModal(${item.id})" class="inline-flex items-center gap-1.5 text-xs font-semibold text-charcoal hover:text-terracotta transition-colors cursor-pointer py-1">
+                            Read Full Review <span class="text-base leading-none">→</span>
+                        </button>
+                    </div>
+                </article>
+            `).join("");
+        }
+
+        // Category Tab Click Listeners
+        categoryTabs.forEach(tab => {
+            tab.addEventListener("click", () => {
+                categoryTabs.forEach(t => {
+                    t.classList.remove("bg-charcoal", "text-cream", "shadow-xs");
+                    t.classList.add("bg-cream", "text-muted", "border", "border-stone-200/80");
+                });
+                tab.classList.remove("bg-cream", "text-muted", "border", "border-stone-200/80");
+                tab.classList.add("bg-charcoal", "text-cream", "shadow-xs");
+
+                activeCategory = tab.getAttribute("data-category");
+                renderReviews();
+            });
+        });
+
+        // Verdict Select Listener
+        verdictFilter.addEventListener("change", (e) => {
+            activeVerdict = e.target.value;
+            renderReviews();
+        });
+
+        // Search Input Listener
+        searchInput.addEventListener("input", (e) => {
+            searchQuery = e.target.value;
+            renderReviews();
+        });
+
+        // Hero Quick-Filter Pills Trigger
+        function quickFilterTrigger(type, value) {
+            if (type === "verdict") {
+                activeVerdict = value;
+                verdictFilter.value = value;
+                activeCategory = "All";
+                updateCategoryTabVisual("All");
+            } else if (type === "category") {
+                activeCategory = value;
+                updateCategoryTabVisual(value);
+                activeVerdict = "All";
+                verdictFilter.value = "All";
+            }
+            renderReviews();
+            document.getElementById("reviews").scrollIntoView({ behavior: "smooth" });
+        }
+
+        function updateCategoryTabVisual(catName) {
+            categoryTabs.forEach(t => {
+                if (t.getAttribute("data-category") === catName) {
+                    t.classList.remove("bg-cream", "text-muted", "border", "border-stone-200/80");
+                    t.classList.add("bg-charcoal", "text-cream", "shadow-xs");
+                } else {
+                    t.classList.remove("bg-charcoal", "text-cream", "shadow-xs");
+                    t.classList.add("bg-cream", "text-muted", "border", "border-stone-200/80");
+                }
+            });
+        }
+
+        function resetAllFilters() {
+            activeCategory = "All";
+            activeVerdict = "All";
+            searchQuery = "";
+            verdictFilter.value = "All";
+            searchInput.value = "";
+            updateCategoryTabVisual("All");
+            renderReviews();
+        }
+
+        // 2. Detailed Review Modal Logic
+        const reviewModal = document.getElementById("review-modal");
+
+        function openReviewModal(id) {
+            const item = reviewsData.find(r => r.id === id);
+            if (!item) return;
+
+            const banner = document.getElementById("modal-banner");
+            banner.className = `p-6 sm:p-8 ${item.gradientClass} flex items-start justify-between`;
+
+            document.getElementById("modal-icon").textContent = item.icon;
+            document.getElementById("modal-category").textContent = item.category;
+            document.getElementById("modal-title").textContent = item.title;
+            document.getElementById("modal-brand").textContent = `${item.brand} • ${item.price}`;
+
+            const badge = document.getElementById("modal-verdict-badge");
+            badge.textContent = item.verdict;
+            badge.className = `px-3.5 py-1 rounded-full text-xs font-bold ${getVerdictBadgeStyle(item.verdict)}`;
+
+            document.getElementById("modal-rating").textContent = `${renderStars(item.rating)} ${item.rating}/5`;
+            document.getElementById("modal-test-duration").textContent = item.testDuration;
+            document.getElementById("modal-full-review").textContent = item.fullReview;
+
+            document.getElementById("modal-pros").innerHTML = item.pros
+                .map(pro => `<li class="flex items-start gap-2"><span class="text-sage font-bold">+</span><span>${pro}</span></li>`)
+                .join("");
+
+            document.getElementById("modal-cons").innerHTML = item.cons
+                .map(con => `<li class="flex items-start gap-2"><span class="text-terracotta font-bold">–</span><span>${con}</span></li>`)
+                .join("");
+
+            reviewModal.classList.remove("hidden");
+            reviewModal.classList.add("flex");
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeReviewModal() {
+            reviewModal.classList.add("hidden");
+            reviewModal.classList.remove("flex");
+            document.body.style.overflow = "";
+        }
+
+        // Escape key closes modal
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && !reviewModal.classList.contains("hidden")) {
+                closeReviewModal();
+            }
+        });
+
+        // 3. Interactive Media Kit Rate Card Calculator
+        const deliverableCheckboxes = document.querySelectorAll(".deliverable-checkbox");
+        const estimatedTotalEl = document.getElementById("estimated-total");
+        const bundleDiscountBadge = document.getElementById("bundle-discount-badge");
+
+        function calculatePackageEstimate() {
+            let rawSum = 0;
+            let count = 0;
+            const selectedNames = [];
+
+            deliverableCheckboxes.forEach(cb => {
+                if (cb.checked) {
+                    rawSum += Number(cb.getAttribute("data-price"));
+                    count++;
+                    selectedNames.push(cb.getAttribute("data-name"));
+                }
+            });
+
+            // Apply 10% bundle discount if 2 or more deliverables selected
+            let finalTotal = rawSum;
+            if (count >= 2) {
+                finalTotal = Math.round(rawSum * 0.9);
+                bundleDiscountBadge.classList.remove("hidden");
+            } else {
+                bundleDiscountBadge.classList.add("hidden");
+            }
+
+            estimatedTotalEl.textContent = `$${finalTotal}`;
+            return { finalTotal, selectedNames };
+        }
+
+        deliverableCheckboxes.forEach(cb => {
+            cb.addEventListener("change", calculatePackageEstimate);
+        });
+
+        function applyPackageToInquiry() {
+            const { finalTotal, selectedNames } = calculatePackageEstimate();
+            const budgetInput = document.getElementById("campaign-budget");
+            const detailsInput = document.getElementById("campaign-details");
+
+            budgetInput.value = `$${finalTotal} (Custom Media Kit Package)`;
+            if (selectedNames.length > 0) {
+                detailsInput.value = `Interested in booking:\n• ${selectedNames.join("\n• ")}\n\nProduct & timeline details: `;
+            }
+
+            document.getElementById("collaborate").scrollIntoView({ behavior: "smooth" });
+            document.getElementById("brand-name").focus();
+        }
+
+        // 4. Form Validation & Interactive Confirmations
+        const brandForm = document.getElementById("brand-collab-form");
+        brandForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+            let valid = true;
+
+            const brandName = document.getElementById("brand-name");
+            const contactEmail = document.getElementById("contact-email");
+            const campaignDetails = document.getElementById("campaign-details");
+
+            // Reset error states
+            brandForm.querySelectorAll(".error-msg").forEach(el => el.classList.add("hidden"));
+
+            if (!brandName.value.trim()) {
+                brandName.nextElementSibling.classList.remove("hidden");
+                valid = false;
+            }
+            if (!contactEmail.value.trim() || !contactEmail.value.includes("@")) {
+                contactEmail.nextElementSibling.classList.remove("hidden");
+                valid = false;
+            }
+            if (!campaignDetails.value.trim()) {
+                campaignDetails.nextElementSibling.classList.remove("hidden");
+                valid = false;
+            }
+
+            if (!valid) return;
+
+            const successBox = document.getElementById("brand-form-success");
+            const successDetails = document.getElementById("brand-success-details");
+            successDetails.textContent = `Thank you, ${brandName.value.trim()}! Your ${document.getElementById("collab-type").value} inquiry has been logged for @reveiws_by_alia. Confirmation sent to ${contactEmail.value.trim()}.`;
+            successBox.classList.remove("hidden");
+            brandForm.reset();
+        });
+
+        // Follower Product Suggestion Form
+        const suggestForm = document.getElementById("product-suggest-form");
+        suggestForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const productInput = document.getElementById("suggest-product-name");
+            const handleInput = document.getElementById("suggest-ig-handle");
+            const errorMsg = productInput.nextElementSibling;
+
+            if (!productInput.value.trim()) {
+                errorMsg.classList.remove("hidden");
+                return;
+            }
+            errorMsg.classList.add("hidden");
+
+            const productName = productInput.value.trim();
+            const handle = handleInput.value.trim();
+
+            // Add pill dynamically to the testing queue preview
+            const queueContainer = document.getElementById("testing-queue-pills");
+            const newPill = document.createElement("span");
+            newPill.className = "px-3 py-1 rounded-full bg-blush/70 text-xs font-medium text-charcoal border border-terracotta/30";
+            newPill.textContent = `${productName} ✨`;
+            queueContainer.prepend(newPill);
+
+            const successBox = document.getElementById("suggest-form-success");
+            const successText = document.getElementById("suggest-success-text");
+            successText.textContent = `Added "${productName}" to Alia's testing wishlist${handle ? ` (will tag ${handle} when reviewed!)` : "!"}`;
+            successBox.classList.remove("hidden");
+
+            suggestForm.reset();
+        });
+
+        // 5. Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+        const iconOpen = document.getElementById("menu-icon-open");
+        const iconClose = document.getElementById("menu-icon-close");
+
+        mobileMenuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+            iconOpen.classList.toggle("hidden");
+            iconClose.classList.toggle("hidden");
+        });
+
+        document.querySelectorAll(".mobile-nav-link").forEach(link => {
+            link.addEventListener("click", () => {
+                mobileMenu.classList.add("hidden");
+                iconOpen.classList.remove("hidden");
+                iconClose.classList.add("hidden");
+            });
+        });
+
+        // Initial Render on Window Load
+        window.addEventListener("DOMContentLoaded", () => {
+            renderReviews();
+            calculatePackageEstimate();
+        });
+    </script>
+</body>
+</html>
